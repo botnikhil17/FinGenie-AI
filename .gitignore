@@ -1,5 +1,24 @@
+# Python environments and bytecode
 .venv/
+venv/
 __pycache__/
-*.pyc
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Local configuration and secrets
 .env
+.env.*
+!.env.example
+*.pem
+*.key
 .vscode/
+
+# Local document and retrieval storage
+data/private/
+vectorstore/
+chroma_db/
+
+# OS files
+.DS_Store
+Thumbs.db
